@@ -1,7 +1,7 @@
 
 # 🏄‍♂️ Rafiul Islam
 
-**`CSE graduate  (Software Engineer)`**
+**`SOC Analyst - CSE graduate  (Software Engineer)`**
 
 
 
